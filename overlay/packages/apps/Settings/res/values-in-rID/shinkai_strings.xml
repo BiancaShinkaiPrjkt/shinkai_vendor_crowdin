@@ -94,7 +94,7 @@
     <string name="floating_rotation_button_title">Tombol putar melayang</string>
     <string name="floating_rotation_button_summary">Tampilkan tombol putar mengambang saat perangkat diputar.</string>
 
-    <!-- Pocket mode -->
-    <string name="proximity_wake_title">Cegah aktivasi tidak sengaja</string>
-    <string name="proximity_wake_summary">Periksa sensor jarak sebelum menyalakan layar.</string>
+    <!-- Flash SMS -->
+    <string name="disable_flash_sms_title">Nonaktifkan SMS Flash</string>
+    <string name="disable_flash_sms_summary">Mengubah pesan kilat (flash message) layar penuh menjadi SMS teks standar.</string>
 </resources>
