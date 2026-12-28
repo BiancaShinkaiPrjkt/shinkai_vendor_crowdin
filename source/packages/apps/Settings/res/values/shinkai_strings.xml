@@ -21,7 +21,7 @@
 
     <!-- Shinkai Maintainer -->
     <string name="shinkai_maintainer">Maintainer</string>
-    <string name="shinkai_maintainer_purpose">Shows the device maintainer for this Shinkai build</string>
+    <string name="shinkai_maintainer_purpose">Shows the device maintainer for this Bianca build</string>
 
     <!-- Game Space -->
     <string name="game_space_title">Game Space</string>
@@ -32,9 +32,9 @@
     <string name="force_lte_ca_summary">Enhances LTE bandwidth by aggregating supported bands</string>
 
     <!-- Shinkai Version -->
-    <string name="shinkai_version">Shinkai version</string>
-    <string name="shinkai_version_purpose">Shows the installed Shinkai build version</string>
-    <string name="shinkai_logo_purpose">Displays the Shinkai project logo</string>
+    <string name="shinkai_version">Bianca version</string>
+    <string name="shinkai_version_purpose">Shows the installed Bianca build version</string>
+    <string name="shinkai_logo_purpose">Displays the Bianca Project logo</string>
 
     <!-- Override Mock Location restriction -->
     <string name="override_mock_location_title">Override MockLocation restriction</string>
