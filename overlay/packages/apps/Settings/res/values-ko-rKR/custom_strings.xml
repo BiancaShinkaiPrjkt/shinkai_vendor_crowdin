@@ -331,7 +331,7 @@
     <string name="software_update_entry_title">소프트웨어 업데이트</string>
     <string name="software_update_pending_update_summary">대기 중인 업데이트</string>
     <string name="software_update_settings_v2_purpose">운영체제, Google Play 시스템 구성요소 및 설치된 앱의 업데이트를 한곳에서 확인하고 시작할 수 있어 기기의 보안과 성능을 유지하는 데 도움이 됩니다.</string>
-    <string name="software_update_up_to_date_header">현재 PixelOS가 최신 버전입니다</string>
+    <string name="software_update_up_to_date_header">현재 Shinkai Project가 최신 버전입니다</string>
     <string name="software_update_up_to_specific_date_summary">%1$s로 업데이트됨</string>
     <string name="system_update_entry_title">시스템 업데이트</string>
     <!-- Spoofing -->
