@@ -33,7 +33,7 @@
     <string name="show_dev_already_cm">Nu este nevoie, ai activat deja setările pentru dezvoltatori.</string>
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">Atinge pentru a stinge</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Atinge de două ori bara de stare sau ecranul de blocare pentru a stinge ecranul</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Atinge de două ori ecranul de pornire sau ecranul de blocare pentru a stinge ecranul</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">Folosește VPN pentru dispozitivele conectate</string>
     <string name="tethering_allow_vpn_upstreams_summary">Când acest dispozitiv folosește un VPN, toate dispozitivele conectate la hotspot vor folosi același VPN</string>

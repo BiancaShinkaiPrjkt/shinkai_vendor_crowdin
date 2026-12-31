@@ -34,7 +34,7 @@
     <string name="show_dev_already_cm">W porządku, już jesteś programistą.</string>
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">Dotknij, aby uśpić</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Aby wyłączyć wyświetlacz, dwukrotnie naciśnij pasek stanu lub ekran blokady</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Aby wyłączyć wyświetlacz, dwukrotnie naciśnij ekran główny lub ekran blokady</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">Używaj VPN dla podłączonych urządzeń</string>
     <string name="tethering_allow_vpn_upstreams_summary">Gdy to urządzenie korzysta z VPN, wszystkie urządzenia podłączone do hotspotu będą korzystać z tego samego VPN</string>

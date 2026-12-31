@@ -32,7 +32,7 @@
     <string name="show_dev_already_cm">Tidak perlu, Anda sudah mengaktifkan setelan pengembang.</string>
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">Ketuk untuk tidur</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Ketuk dua kali pada bilah status atau layar kunci untuk mematikan layar</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Ketuk dua kali pada layar utama atau layar kunci untuk mematikan layar</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">Gunakan VPN untuk perangkat terhubung</string>
     <string name="tethering_allow_vpn_upstreams_summary">Saat perangkat ini menggunakan VPN, semua perangkat yang terhubung ke hotspot akan menggunakan VPN yang sama</string>

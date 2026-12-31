@@ -32,7 +32,7 @@
     <string name="show_dev_already_cm">開発者向け設定はすでに有効になっています。</string>
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">タップしてスリープ</string>
-    <string name="status_bar_double_tap_to_sleep_summary">ステータスバーまたはロック画面をダブルタップして画面を OFF にします</string>
+    <string name="status_bar_double_tap_to_sleep_summary">ホーム画面またはロック画面をダブルタップして画面を OFF にします</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">接続済みデバイスで VPN を使用</string>
     <string name="tethering_allow_vpn_upstreams_summary">このデバイスが VPN を使用している場合、アクセスポイントに接続しているすべてのデバイスも同じ VPN を使用します</string>

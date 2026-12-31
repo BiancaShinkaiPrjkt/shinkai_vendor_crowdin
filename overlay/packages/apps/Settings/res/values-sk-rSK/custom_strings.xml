@@ -33,7 +33,7 @@
     <string name="show_dev_already_cm">Netreba, už ste povolili možnosti pre vývojárov.</string>
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">Klepnutím uspať</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Vypnúť obrazovku dvojklikom na stavový riadok alebo na obrazovku uzamknutia</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Vypnúť obrazovku dvojklikom na domovskú obrazovku alebo na obrazovku uzamknutia</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">Používať VPN pre pripojené zariadenia</string>
     <string name="tethering_allow_vpn_upstreams_summary">Ak toto zariadenie používa VPN, všetky zariadenia pripojené na hotspot použijú tú istú sieť VPN</string>

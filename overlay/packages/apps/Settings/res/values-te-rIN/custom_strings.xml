@@ -32,7 +32,7 @@
     <string name="show_dev_already_cm">అవసరం లేదు, మీరు ఇప్పటికే డెవలప్మెంట్ సెట్టింగ్లను సక్రీయం చేశారు.</string>
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">తాకితే నిద్రకు</string>
-    <string name="status_bar_double_tap_to_sleep_summary">స్టేటస్ బార్ పై లేక లాక్ స్క్రీన్ పై రెండు సార్లు తాకితే డిస్ప్లే ఆగిపోద్ది</string>
+    <string name="status_bar_double_tap_to_sleep_summary">హోమ్ స్క్రీన్ పై లేక లాక్ స్క్రీన్ పై రెండు సార్లు తాకితే డిస్ప్లే ఆగిపోద్ది</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">ముడిపెట్టిన పరికరాలకు VPN ఉపయోగించే</string>
     <string name="tethering_allow_vpn_upstreams_summary">ఎప్పుడైతే ఈ పరికరం VPN వాడుతుందో,

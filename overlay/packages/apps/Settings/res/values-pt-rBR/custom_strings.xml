@@ -32,7 +32,7 @@
     <string name="show_dev_already_cm">Não é preciso, você já ativou as configurações de desenvolvedor.</string>
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">Toque para dormir</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Toque duas vezes na barra de status ou na tela de bloqueio para desligar a tela</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Toque duas vezes na tela inicial ou na tela de bloqueio para desligar a tela</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">Usar VPN para dispositivos conectados</string>
     <string name="tethering_allow_vpn_upstreams_summary">Ao usar uma VPN nesse dispositivo, todos os dispositivos conectados no ponto de acesso usarão ela também</string>

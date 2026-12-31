@@ -32,7 +32,7 @@
     <string name="show_dev_already_cm">Non è necessario, hai già attivato le opzioni sviluppatore.</string>
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">Tocca per spegnere</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Tocca due volte la barra di stato o la schermata di blocco per spegnere lo schermo</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Tocca due volte la schermata Home o la schermata di blocco per spegnere lo schermo</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">Usa la VPN per i dispositivi connessi</string>
     <string name="tethering_allow_vpn_upstreams_summary">Quando questo dispositivo usa una VPN, tutti i dispositivi connessi all\'hotspot useranno la stessa VPN</string>

@@ -32,7 +32,7 @@
     <string name="show_dev_already_cm">Inutile, vous avez déjà activé les paramètres de développement.</string>
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">Toucher pour mettre en veille</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Appuyer deux fois sur la barre d’état ou l’écran de verrouillage pour éteindre l’écran</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Appuyer deux fois sur l’écran d’accueil ou l’écran de verrouillage pour éteindre l’écran</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">Utiliser le VPN pour les appareils connectés</string>
     <string name="tethering_allow_vpn_upstreams_summary">Lorsque cet appareil utilise un VPN, tous les appareils connectés au point d’accès utiliseront le même VPN</string>

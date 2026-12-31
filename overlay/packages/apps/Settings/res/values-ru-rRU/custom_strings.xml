@@ -35,7 +35,7 @@
     <string name="show_dev_already_cm">Не нужно, вы уже разработчик.</string>
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">Выключение нажатием</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Дважды нажмите на строку состояния или экран блокировки, чтобы выключить экран</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Дважды нажмите на главный экран или экран блокировки, чтобы выключить экран</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">Использовать VPN для подключенных устройств</string>
     <string name="tethering_allow_vpn_upstreams_summary">Когда это устройство использует VPN, все устройства, подключенные к точке доступа, будут использовать тот же VPN</string>

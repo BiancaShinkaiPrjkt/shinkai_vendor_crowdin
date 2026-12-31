@@ -32,7 +32,7 @@
     <string name="show_dev_already_cm">您已处于开发者模式，无需进行此操作。</string>
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">双击熄屏</string>
-    <string name="status_bar_double_tap_to_sleep_summary">在状态栏或锁屏界面点按两次即可关闭屏幕</string>
+    <string name="status_bar_double_tap_to_sleep_summary">在主屏幕或锁屏界面点按两次即可关闭屏幕</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">和已连接设备共享VPN</string>
     <string name="tethering_allow_vpn_upstreams_summary">当本设备连接至VPN时，连接到此设备热点的所有设备将共享此VPN连接</string>

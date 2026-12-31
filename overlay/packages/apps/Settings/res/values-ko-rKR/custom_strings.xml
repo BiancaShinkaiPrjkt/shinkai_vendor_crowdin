@@ -32,7 +32,7 @@
     <string name="show_dev_already_cm">이미 개발자 설정이 활성화되어 있습니다.</string>
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">두 번 탭하여 화면 끄기</string>
-    <string name="status_bar_double_tap_to_sleep_summary">상태 표시줄이나 잠금 화면을 두 번 탭하여 화면 끄기</string>
+    <string name="status_bar_double_tap_to_sleep_summary">홈 화면이나 잠금 화면을 두 번 탭하여 화면 끄기</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">연결된 기기에 VPN 사용</string>
     <string name="tethering_allow_vpn_upstreams_summary">기기가 VPN을 사용 중일 때 핫스팟을 켜면, 핫스팟에 연결된 기기도 같은 VPN을 사용합니다</string>

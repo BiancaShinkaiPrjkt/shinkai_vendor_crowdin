@@ -32,7 +32,7 @@
     <string name="show_dev_already_cm">Niet nodig, je hebt de ontwikkelaarsinstellingen al ingeschakeld.</string>
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">Tikken om te slapen</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Dubbeltik op de statusbalk of het vergrendelscherm om het scherm uit te schakelen</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Dubbeltik op het startscherm of het vergrendelscherm om het scherm uit te schakelen</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">VPN gebruiken voor verbonden apparaten</string>
     <string name="tethering_allow_vpn_upstreams_summary">Wanneer dit apparaat een VPN gebruikt, gebruiken alle apparaten die met de hotspot zijn verbonden dezelfde VPN</string>

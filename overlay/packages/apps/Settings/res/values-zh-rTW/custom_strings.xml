@@ -25,7 +25,7 @@
     <!-- [CHAR LIMIT=NONE] Device Info screen. Okay we get it, stop pressing, you already have it on -->
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">點按休眠</string>
-    <string name="status_bar_double_tap_to_sleep_summary">雙擊狀態欄或鎖屏即可關閉螢幕</string>
+    <string name="status_bar_double_tap_to_sleep_summary">雙擊主畫面或鎖屏即可關閉螢幕</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">讓已連接的裝置使用 VPN</string>
     <string name="tethering_allow_vpn_upstreams_summary">當此裝置正在使用 VPN 時，連接到熱點的所有裝置將使用同一 VPN</string>

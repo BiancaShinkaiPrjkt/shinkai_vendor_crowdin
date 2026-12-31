@@ -32,7 +32,7 @@
     <string name="show_dev_already_cm">Không cần đâu, bạn đã bật cài đặt nhà phát triển rồi.</string>
     <!-- Double tap to sleep on status bar or lockscreen -->
     <string name="status_bar_double_tap_to_sleep_title">Nhấn để tắt màn hình</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Nhấn đúp vào thanh trạng thái hoặc màn hình khóa để tắt màn hình</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Nhấn đúp vào màn hình chính hoặc màn hình khóa để tắt màn hình</string>
     <!-- Hotspot extras -->
     <string name="tethering_allow_vpn_upstreams_title">Dùng VPN cho các thiết bị đã kết nối</string>
     <string name="tethering_allow_vpn_upstreams_summary">Khi thiết bị này đang dùng VPN, mọi thiết bị kết nối với điểm phát sóng cũng sẽ dùng cùng VPN đó</string>
